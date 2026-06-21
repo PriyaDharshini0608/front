@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HORATIO — Fine Timepieces</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<nav>
+  <a href="#" class="nav-logo">Horatio</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#heritage">Heritage</a></li>
+    <li><a href="#craft">Craft</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#collections" class="nav-cta">Explore</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <!-- <div class="hero-bg-img"></div> -->
+  <!-- <div class="hero-bg-overlay"></div> -->
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Est. 1887 · Geneva, Switzerland</p>
+      <h1 class="hero-title">Time, made<br><em>visible</em></h1>
+      <p class="hero-desc">Each Horatio timepiece is assembled by a single master watchmaker, bearing their signature on the caseback. Precision engineered. Handed down.</p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn-primary">View Collections</a>
+        <a href="#heritage" class="btn-secondary">Our Heritage</a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img class="hero-watch-img"
+        src="./public/gurl.jpg"
+        alt="Horatio signature timepiece" />
+    </div>
+  </div>
+</section>
+
+
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-inner" id="marqueeInner">
+  </div>
+</div>
+
+
+<div class="feature-strip">
+  <div class="feature-panel">
+    <img src="./public/green.jpg" alt="Classique" loading="lazy" />
+    <div class="feature-overlay">
+      <span class="feature-label">New Arrival</span>
+      <h3 class="feature-title">Classique<br>Collection</h3>
+    </div>
+  </div>
+  <div class="feature-panel">
+    <img src="./public/date.jpg" alt="Chronograph" loading="lazy" />
+    <div class="feature-overlay">
+      <span class="feature-label">Limited Edition</span>
+      <h3 class="feature-title">Chronos<br>Flyback</h3>
+    </div>
+  </div>
+  <div class="feature-panel">
+    <img src="./public/titan.jpg" alt="Tourbillon" loading="lazy" />
+    <div class="feature-overlay">
+      <span class="feature-label">Haute Horlogerie</span>
+      <h3 class="feature-title">Tourbillon<br>Voltige</h3>
+    </div>
+  </div>
+</div>
+
+
+<section class="section" id="collections">
+  <div class="collection-header">
+    <div>
+      <p class="section-eyebrow">Timepieces</p>
+      <h2 class="section-title">Our Collections</h2>
+    </div>
+    <a href="#" class="btn-secondary">View All</a>
+  </div>
+  <div class="collection-grid" id="watchGrid"></div>
+</section>
+
+
+<div class="heritage" id="heritage">
+  <div class="heritage-inner">
+    <div class="heritage-visual">
+      <img src="./public/fas.jpg" alt="Geneva Atelier" loading="lazy" />
+      <div class="heritage-visual-overlay"></div>
+      <div class="heritage-num">1887</div>
+    </div>
+    <div class="heritage-text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title heritage-section-title">Five generations of horological mastery</h2>
+      <div class="divider"></div>
+      <p class="heritage-para">
+        Founded in Geneva by Auguste Horatio, our manufacture has never wavered from its founding principle: that a watch is not a product, but a promise. Every movement is assembled by hand, tested for 18 days, and signed by its maker.
+      </p>
+      <div class="heritage-stats">
+        <div>
+          <div class="heritage-stat-num">137</div>
+          <div class="heritage-stat-label">Years of craft</div>
+        </div>
+        <div>
+          <div class="heritage-stat-num">312</div>
+          <div class="heritage-stat-label">Components per movement</div>
+        </div>
+        <div>
+          <div class="heritage-stat-num">18</div>
+          <div class="heritage-stat-label">Days of testing</div>
+        </div>
+      </div>
+      <a href="#" class="btn-primary">Discover the Atelier</a>
+    </div>
+  </div>
+</div>
+
+
+<section class="section" id="craft">
+  <div class="craft-header">
+    <p class="section-eyebrow">Craftsmanship</p>
+    <h2 class="section-title">Made without compromise</h2>
+  </div>
+  <div class="craft-grid">
+    <div class="craft-item">
+      <img class="craft-img" src="./public/foot1.jpg" alt="In-house movement" loading="lazy" />
+      <h3 class="craft-title">In-house Movement</h3>
+      <p class="craft-desc">Every calibre designed, manufactured, and finished entirely in our Geneva workshops.</p>
+    </div>
+    <div class="craft-item">
+      <img class="craft-img" src="./public/foot2.jpg" alt="Dial finishing" loading="lazy" />
+      <h3 class="craft-title">Côtes de Genève</h3>
+      <p class="craft-desc">Bridges finished with traditional Geneva stripe — visible through the sapphire caseback.</p>
+    </div>
+    <div class="craft-item">
+      <img class="craft-img" src="./public/foot3.jpg" alt="Sapphire crystal" loading="lazy" />
+      <h3 class="craft-title">Sapphire Crystal</h3>
+      <p class="craft-desc">Anti-reflective treated sapphire, rated at 1000 Vickers — harder than any metal.</p>
+    </div>
+    <div class="craft-item">
+      <img class="craft-img" src="./public/foot4.jpg" alt="Caseback engraving" loading="lazy" />
+      <h3 class="craft-title">Signed Caseback</h3>
+      <p class="craft-desc">The watchmaker who assembled your piece engraves their initials — a personal guarantee.</p>
+    </div>
+  </div>
+</section>
+
+
+<div class="newsletter" id="contact">
+  <p class="section-eyebrow newsletter-eyebrow">Stay Connected</p>
+  <h2 class="newsletter-title">The Horatio Circular</h2>
+  <p class="newsletter-sub">Private previews, atelier visits, and limited releases — for those who understand time.</p>
+  <div class="newsletter-form">
+    <input class="newsletter-input" type="email" placeholder="Your email address" />
+    <button class="newsletter-submit">Subscribe</button>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <span class="footer-brand">Horatio</span>
+      <p class="footer-tagline">Fine timepieces since 1887.<br>Geneva, Switzerland.<br><br>Every second, a choice.</p>
+    </div>
+    <div>
+      <p class="footer-heading">Collections</p>
+      <ul class="footer-links">
+        <li><a href="#">Perpetuelle</a></li>
+        <li><a href="#">Chronos</a></li>
+        <li><a href="#">Submariner</a></li>
+        <li><a href="#">Classique</a></li>
+        <li><a href="#">Tourbillon</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Maison</p>
+      <ul class="footer-links">
+        <li><a href="#">Our Heritage</a></li>
+        <li><a href="#">The Atelier</a></li>
+        <li><a href="#">Watchmakers</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Services</p>
+      <ul class="footer-links">
+        <li><a href="#">Boutiques</a></li>
+        <li><a href="#">Servicing</a></li>
+        <li><a href="#">Authentication</a></li>
+        <li><a href="#">Engraving</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Horatio Manufacture SA. All rights reserved.</span>
+    <span>Privacy · Legal · Terms</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
